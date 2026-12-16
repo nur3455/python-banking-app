@@ -88,3 +88,5 @@ This is a learning project, so it is not meant to protect real money.
 ## 📄 License
 
 MIT
+
+⭐ If you like this project, consider giving the repository a star!
